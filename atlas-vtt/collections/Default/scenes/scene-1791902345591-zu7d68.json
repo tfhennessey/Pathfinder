@@ -1,5 +1,5 @@
 {
-  "mapPath": "atlas-vtt/collections/Default/scenes/Otari.atlasmap",
+  "mapPath": "atlas-vtt/collections/Default/scenes/Otari/Otari.atlasmap",
   "atlasRecord": {
     "format": 1,
     "type": "scene",
@@ -8,6 +8,6 @@
     "tags": [],
     "id": "scene-1791902345591-zu7d68",
     "createdAt": 1791902345591,
-    "modifiedAt": 1791902345591
+    "modifiedAt": 1797467004223
   }
 }

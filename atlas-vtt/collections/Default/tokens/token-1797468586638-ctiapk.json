@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "180px Skeleton guard 1515524410",
+    "imagePath": "atlas-vtt/collections/Default/tokens/Monsters/180px_Skeleton_guard_1515524410_1797468586607_c308c3.webp",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/180px_Skeleton_guard_1515524410_1797468586607_c308c3-8246de0c.webp",
+    "id": "token-1797468586638-ctiapk",
+    "createdAt": 1797468586638,
+    "modifiedAt": 1797468627158,
+    "statblockPath": "Monsters/bestiary-1/skeleton-guard.md"
+  }
+}

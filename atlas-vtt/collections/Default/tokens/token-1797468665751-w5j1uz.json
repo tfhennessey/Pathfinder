@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Zombie Shambler",
+    "imagePath": "atlas-vtt/collections/Default/tokens/Monsters/8d743687a558a3b2315f0cdea00d2e56_3164675684_1797468665720_a3hpep.webp",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/8d743687a558a3b2315f0cdea00d2e56_3164675684_1797468665720_a3hpep-4868b9ec.webp",
+    "id": "token-1797468665751-w5j1uz",
+    "createdAt": 1797468665751,
+    "modifiedAt": 1797468744681,
+    "statblockPath": "Monsters/bestiary-1/zombie-shambler.md"
+  }
+}

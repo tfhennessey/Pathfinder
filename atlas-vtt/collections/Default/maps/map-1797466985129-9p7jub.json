@@ -1,0 +1,21 @@
+{
+  "id": "map-1797466985129-9p7jub",
+  "name": "otari graveyard",
+  "mapFilePath": "atlas-vtt/assets/otari_graveyard_1797466985095_vksc52.jpg",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797466985129,
+  "modifiedAt": 1797466985129,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "otari graveyard",
+    "mapFilePath": "atlas-vtt/assets/otari_graveyard_1797466985095_vksc52.jpg",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/otari_graveyard_1797466985095_vksc52-8e2949fc.webp",
+    "id": "map-1797466985129-9p7jub",
+    "createdAt": 1797466985129,
+    "modifiedAt": 1797466985129
+  }
+}

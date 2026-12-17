@@ -8,6 +8,7 @@ tags:
 statblock: inline
 name: "Skeleton Guard"
 level: -1
+image: atlas-vtt/collections/Default/tokens/Monsters/180px_Skeleton_guard_1515524410_1797468586607_c308c3.webp
 ---
 
 ```statblock

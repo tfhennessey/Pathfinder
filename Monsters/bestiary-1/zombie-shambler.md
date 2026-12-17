@@ -8,6 +8,7 @@ tags:
 statblock: inline
 name: "Zombie Shambler"
 level: -1
+image: atlas-vtt/collections/Default/tokens/Monsters/8d743687a558a3b2315f0cdea00d2e56_3164675684_1797468665720_a3hpep.webp
 ---
 
 ```statblock
